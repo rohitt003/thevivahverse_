@@ -17,6 +17,7 @@ function App() {
         <div className="nav-links">
           <a href="#home">Home</a>
           <a href="#story">Our Story</a>
+          <a href="#projects">Projects</a>
           <a href="#founder">Founder</a>
           <a href="#gallery">Gallery</a>
           <a href="#contact">Contact</a>
@@ -72,6 +73,41 @@ function App() {
           <p className="brand-name">THE VIVAH VERSE</p>
         </div>
       </section>
+
+{/* Projects Section */}
+<section className="projects-section" id="projects">
+  <p className="subtitle">OUR CREATIVE WORK</p>
+  <h2>Our Projects</h2>
+
+  <div className="projects-container">
+
+    <div className="project-card">
+      <h3>Wedding Photography</h3>
+      <p>Beautiful moments captured forever.</p>
+      <a
+        href="https://drive.google.com/drive/folders/1G9tniremcub3dZ1eZILwkW8By6rah5U6?usp=sharing"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View Project ↗
+      </a>
+    </div>
+
+    <div className="project-card">
+      <h3>Pre-Wedding Shoot</h3>
+      <p>Explore our pre-wedding stories.</p>
+      <a
+        href="https://drive.google.com/drive/folders/1senzOb3_sslkXHlZ4Ns05J43H0bOBIhM?usp=sharing"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View Project ↗
+      </a>
+    </div>
+
+  </div>
+</section>
+
 
       {/* Founder's Message */}
       <section className="message-section" id="story">

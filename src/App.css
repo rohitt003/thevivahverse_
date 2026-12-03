@@ -367,3 +367,43 @@ footer p {
   letter-spacing: 2px;
   transition: .3s;
 }
+
+
+.projects-section {
+  padding: 80px 8%;
+  text-align: center;
+  background: #f8f3ed;
+}
+
+.projects-section h2 {
+  font-size: 40px;
+  color: #72513e;
+  margin-bottom: 40px;
+}
+
+.projects-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  width: 280px;
+  padding: 35px 20px;
+  background: white;
+  border: 1px solid #ded1c5;
+}
+
+.project-card h3 {
+  color: #72513e;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: #9c7156;
+  color: white;
+  text-decoration: none;
+}

@@ -1,4 +1,11 @@
 
+html {
+  scroll-behavior: smooth;
+}
+
+#inquiry {
+  scroll-margin-top: 80px;
+}
 .inquiry-section {
   background: #f8f3ed;
   padding: 80px 20px;
