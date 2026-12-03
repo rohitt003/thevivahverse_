@@ -1,0 +1,64 @@
+
+.inquiry-section {
+  background: #f8f3ed;
+  padding: 80px 20px;
+}
+
+.inquiry-content {
+  max-width: 650px;
+  margin: auto;
+  text-align: center;
+}
+
+.inquiry-content h1 {
+  font-size: 42px;
+  color: #72513e;
+}
+
+.inquiry-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.inquiry-content input,
+.inquiry-content select,
+.inquiry-content textarea {
+  padding: 15px;
+  border: 1px solid #ded1c5;
+  background: rgba(2, 0, 0, 0.164);
+  font-size: 15px;
+}
+
+.inquiry-content button {
+  padding: 17px;
+  background: #9c7156;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.inquiry-content button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.success-message {
+  margin-top: 25px;
+  color: green;
+}
+
+.success-message a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 20px;
+  background: #25D366;
+  color: white;
+  text-decoration: none;
+}
+
+.error-message {
+  color: red;
+  margin-top: 20px;
+}

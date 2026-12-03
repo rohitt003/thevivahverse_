@@ -356,3 +356,14 @@ footer p {
     font-size: 32px;
   }
 }
+
+#inquiryBtn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 2px 10px;
+  background: #b18b58;
+  color: white;
+  font-size: 11px;
+  letter-spacing: 2px;
+  transition: .3s;
+}

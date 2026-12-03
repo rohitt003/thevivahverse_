@@ -1,11 +1,12 @@
 
 import React from "react";
 import "./App.css";
+import Inquiry from "./Inquiry";
 
 function App() {
   return (
     <div className="founder-page">
-
+      
       {/* Navbar */}
       <nav className="navbar">
         <div className="logo">
@@ -19,6 +20,7 @@ function App() {
           <a href="#founder">Founder</a>
           <a href="#gallery">Gallery</a>
           <a href="#contact">Contact</a>
+          <a href="#inquiry" id="inquiryBtn">Inquiry</a>
         </div>
       </nav>
 
@@ -36,6 +38,7 @@ function App() {
           </a>
         </div>
       </section>
+      <Inquiry />
 
       {/* Founder Section */}
       <section className="founder-section" id="founder">
@@ -118,9 +121,11 @@ function App() {
         <p>Capturing Love, Creating Memories.</p>
         <p>© 2026 The Vivah Verse. All Rights Reserved.</p>
       </footer>
+      
 
     </div>
   );
 }
 
 export default App;
+
