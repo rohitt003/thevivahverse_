@@ -111,7 +111,7 @@ function App() {
       <section className="contact-section" id="contact">
         <p className="subtitle">LET'S CREATE SOMETHING BEAUTIFUL</p>
         <h2>Your Story Deserves To Be Remembered.</h2>
-        <a href="https://instagram.com/" className="contact-btn">
+        <a href="https://www.instagram.com/thevivahverse_/" className="contact-btn">
           LET'S CONNECT
         </a>
       </section>
