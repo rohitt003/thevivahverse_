@@ -2,11 +2,24 @@
 import React from "react";
 import "./App.css";
 import Inquiry from "./Inquiry";
+import Founder from "./Founder/Founder";
+import OurStory from "./OurStory/OurStory";
+import Gallery from "./Gallery/Gallery";
+import Contact from "./Contact/Contact";
+// import Projects from "./Project/Project";
 
-function App() {
+
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  Link
+} from "react-router-dom";
+
+function Home() {
   return (
     <div className="founder-page">
-      
+
       {/* Navbar */}
       <nav className="navbar">
         <div className="logo">
@@ -16,11 +29,11 @@ function App() {
 
         <div className="nav-links">
           <a href="#home">Home</a>
-          <a href="#story">Our Story</a>
+          <Link to="/our-story">Our Story</Link>
           <a href="#projects">Projects</a>
-          <a href="#founder">Founder</a>
-          <a href="#gallery">Gallery</a>
-          <a href="#contact">Contact</a>
+          <Link to="/founder">Founder</Link>
+          <Link to="/gallery">Gallery</Link>
+          <Link to="/contact">Contact</Link>
           <a href="#inquiry" id="inquiryBtn">Inquiry</a>
         </div>
       </nav>
@@ -39,7 +52,7 @@ function App() {
           </a>
         </div>
       </section>
-      <Inquiry />
+
 
       {/* Founder Section */}
       <section className="founder-section" id="founder">
@@ -74,46 +87,47 @@ function App() {
         </div>
       </section>
 
-{/* Projects Section */}
-<section className="projects-section" id="projects">
-  <p className="subtitle">OUR CREATIVE WORK</p>
-  <h2>Our Projects</h2>
+      {/* Projects Section */}
+      <section className="projects-section" id="projects">
+        <p className="subtitle">OUR CREATIVE WORK</p>
+        <h2>Our Projects</h2>
 
-  <div className="projects-container">
+        <div className="projects-container">
 
-    <div className="project-card">
-      <h3>Wedding Photography</h3>
-      <p>Beautiful moments captured forever.</p>
-      <a
-        href="https://drive.google.com/drive/folders/1G9tniremcub3dZ1eZILwkW8By6rah5U6?usp=sharing"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        View Project ↗
-      </a>
-    </div>
+          <div className="project-card">
+            <h3>Wedding Photography</h3>
+            <p>Beautiful moments captured forever.</p>
+            <a
+              href="https://drive.google.com/drive/folders/1G9tniremcub3dZ1eZILwkW8By6rah5U6?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Project ↗
+            </a>
+          </div>
 
-    <div className="project-card">
-      <h3>Pre-Wedding Shoot</h3>
-      <p>Explore our pre-wedding stories.</p>
-      <a
-        href="https://drive.google.com/drive/folders/1senzOb3_sslkXHlZ4Ns05J43H0bOBIhM?usp=sharing"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        View Project ↗
-      </a>
-    </div>
+          <div className="project-card">
+            <h3>Pre-Wedding Shoot</h3>
+            <p>Explore our pre-wedding stories.</p>
+            <a
+              href="https://drive.google.com/drive/folders/1senzOb3_sslkXHlZ4Ns05J43H0bOBIhM?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Project ↗
+            </a>
+          </div>
 
-  </div>
-</section>
-
+        </div>
+      </section>
 
       {/* Founder's Message */}
       <section className="message-section" id="story">
         <p className="subtitle">A MESSAGE FROM THE HEART</p>
-        <h2>We Don't Just Capture Pictures,<br />
-          We Preserve Feelings.</h2>
+        <h2>
+          We Don't Just Capture Pictures,<br />
+          We Preserve Feelings.
+        </h2>
 
         <p className="message">
           "My dream is to turn fleeting moments into
@@ -129,9 +143,18 @@ function App() {
         <h2>Behind The Lens</h2>
 
         <div className="gallery">
-          <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800" alt="Wedding photography" />
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800" alt="Wedding couple" />
-          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800" alt="Wedding moments" />
+          <img
+            src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800"
+            alt="Wedding photography"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800"
+            alt="Wedding couple"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800"
+            alt="Wedding moments"
+          />
         </div>
       </section>
 
@@ -147,21 +170,46 @@ function App() {
       <section className="contact-section" id="contact">
         <p className="subtitle">LET'S CREATE SOMETHING BEAUTIFUL</p>
         <h2>Your Story Deserves To Be Remembered.</h2>
-        <a href="https://www.instagram.com/thevivahverse_/" className="contact-btn">
+        <a
+          href="https://www.instagram.com/thevivahverse_/"
+          className="contact-btn"
+        >
           LET'S CONNECT
         </a>
       </section>
 
+      {/* Footer */}
       <footer>
         <h2>THE VIVAH VERSE</h2>
         <p>Capturing Love, Creating Memories.</p>
         <p>© 2026 The Vivah Verse. All Rights Reserved.</p>
       </footer>
-      
 
     </div>
   );
 }
 
-export default App;
 
+// Main App with Routing
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+
+        <Route path="/our-story" element={<OurStory />} />
+
+        <Route path="/founder" element={<Founder />} />
+
+        <Route path="/gallery" element={<Gallery />} />
+
+        <Route path="/contact" element={<Contact />} />
+        
+      </Routes>
+    </BrowserRouter>
+  );
+}
+
+
+
+export default App;

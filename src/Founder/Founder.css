@@ -1,0 +1,161 @@
+
+.founder-page {
+  width: 100%;
+  background: #fff7f9;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+
+.founder-hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 10%;
+  gap: 60px;
+}
+
+.founder-content {
+  flex: 1;
+}
+
+.founder-tag {
+  color: #d85b86;
+  letter-spacing: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.founder-content h1 {
+  font-size: 55px;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.founder-content h1 span,
+.founder-about h2 span {
+  color: #d85b86;
+}
+
+.founder-content h3 {
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 25px;
+}
+
+.founder-description {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #666;
+  max-width: 550px;
+}
+
+.founder-btn {
+  margin-top: 30px;
+  padding: 15px 35px;
+  background: #d85b86;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.founder-btn:hover {
+  background: #222;
+  transform: translateY(-3px);
+}
+
+/* Founder Image */
+
+.founder-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.founder-image img {
+  width: 100%;
+  max-width: 430px;
+  height: 550px;
+  object-fit: cover;
+  border-radius: 220px 220px 10px 10px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* About Section */
+
+.founder-about {
+  text-align: center;
+  padding: 90px 15%;
+  background: white;
+}
+
+.founder-about h2 {
+  font-size: 38px;
+  margin-bottom: 25px;
+}
+
+.founder-about > p:last-child {
+  max-width: 750px;
+  margin: auto;
+  color: #666;
+  line-height: 2;
+  font-size: 16px;
+}
+
+/* Stats */
+
+.founder-stats {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  padding: 70px 10%;
+  text-align: center;
+}
+
+.stat-box h2 {
+  font-size: 42px;
+  color: #d85b86;
+  margin-bottom: 10px;
+}
+
+.stat-box p {
+  color: #666;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .founder-hero {
+    flex-direction: column;
+    padding: 50px 7%;
+    text-align: center;
+  }
+
+  .founder-content h1 {
+    font-size: 38px;
+  }
+
+  .founder-image img {
+    height: 420px;
+  }
+
+  .founder-about {
+    padding: 60px 7%;
+  }
+
+  .founder-about h2 {
+    font-size: 29px;
+  }
+
+  .founder-stats {
+    flex-direction: column;
+    gap: 35px;
+  }
+}
