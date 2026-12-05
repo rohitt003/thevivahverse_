@@ -1,7 +1,7 @@
 
 .founder-page {
   width: 100%;
-  background: #fff7f9;
+  background: #fff6f8;
   color: #222;
   font-family: Arial, sans-serif;
 }
@@ -35,7 +35,7 @@
   line-height: 1.2;
 }
 
-.founder-content h1 span,
+.founder-content h1 ,
 .founder-about h2 span {
   color: #d85b86;
 }
@@ -85,6 +85,12 @@
   object-fit: cover;
   border-radius: 220px 220px 10px 10px;
   box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+.founder-name {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #d85b86;
 }
 
 /* About Section */
