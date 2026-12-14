@@ -1,9 +1,7 @@
 
 import React, { useState } from "react";
-import "./Gallery.css";
 
 function Gallery() {
-
   const [activeCategory, setActiveCategory] = useState("All");
 
   const categories = [
@@ -62,56 +60,87 @@ function Gallery() {
         );
 
   return (
-    <div className="gallery-page">
+    <div className="min-h-screen bg-[#fff7f9] pb-20 font-[Arial,sans-serif]">
 
       {/* Gallery Header */}
 
-      <section className="gallery-header">
-        <p>OUR CREATIVE COLLECTION</p>
+      <section className="px-5 pt-20 pb-10 text-center sm:pt-[90px]">
 
-        <h1>
-          Captured <span>Moments</span>
+        <p className="text-[13px] font-bold tracking-[4px] text-[#d85b86]">
+          OUR CREATIVE COLLECTION
+        </p>
+
+        <h1 className="my-5 text-[38px] font-normal text-[#222] sm:text-[55px]">
+          Captured{" "}
+          <span className="text-[#d85b86]">
+            Moments
+          </span>
         </h1>
 
-        <h3>Every Frame Tells A Beautiful Story</h3>
+        <h3 className="text-xl font-normal text-[#222]">
+          Every Frame Tells A Beautiful Story
+        </h3>
 
-        <p className="gallery-intro">
+        <p className="mx-auto my-5 max-w-[600px] leading-[1.8] text-[#777]">
           Explore our collection of timeless photographs,
           cinematic stories and unforgettable memories.
         </p>
+
       </section>
 
       {/* Categories */}
 
-      <section className="gallery-categories">
+      <section className="flex flex-wrap justify-center gap-[15px] px-5 pt-[25px] pb-[45px]">
+
         {categories.map((category) => (
           <button
             key={category}
-            className={
-              activeCategory === category ? "active" : ""
-            }
             onClick={() => setActiveCategory(category)}
+            className={`cursor-pointer rounded-full border border-[#d85b86] px-[25px] py-3 text-sm transition-all duration-300 hover:bg-[#d85b86] hover:text-white ${
+              activeCategory === category
+                ? "bg-[#d85b86] text-white"
+                : "bg-transparent text-[#d85b86]"
+            }`}
           >
             {category}
           </button>
         ))}
+
       </section>
 
       {/* Gallery Images */}
 
-      <section className="gallery-grid">
+      <section className="mx-auto grid max-w-[1250px] grid-cols-1 gap-[25px] px-[25px] sm:grid-cols-2 lg:grid-cols-3">
+
         {filteredPhotos.map((photo) => (
-          <div className="gallery-card" key={photo.id}>
+          <div
+            className="group relative h-[350px] cursor-pointer overflow-hidden rounded-xl sm:h-[380px]"
+            key={photo.id}
+          >
 
-            <img src={photo.image} alt={photo.title} />
+            <img
+              src={photo.image}
+              alt={photo.title}
+              className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+            />
 
-            <div className="gallery-overlay">
-              <h3>{photo.title}</h3>
-              <p>{photo.category}</p>
+            {/* Image Overlay */}
+
+            <div className="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent px-5 pt-[35px] pb-5 text-white opacity-0 transition-opacity duration-400 group-hover:opacity-100">
+
+              <h3 className="mb-2 text-[21px]">
+                {photo.title}
+              </h3>
+
+              <p className="text-sm text-[#ffc1d4]">
+                {photo.category}
+              </p>
+
             </div>
 
           </div>
         ))}
+
       </section>
 
     </div>
