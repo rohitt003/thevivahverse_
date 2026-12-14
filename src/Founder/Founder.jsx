@@ -15,7 +15,7 @@ function Founder() {
           </p>
 
           <h1 className="text-[38px] md:text-[55px] mb-5 leading-[1.2] font-bold">
-            Meet Our <span className="text-[#d85b86]">Founder</span>
+            Meet Our <span className="text-[#d85b86]">Founder & Co-Founder</span>
           </h1>
 
           <h3 className="text-[22px] font-normal mb-[25px]">
@@ -55,28 +55,6 @@ function Founder() {
 
       </section>
 
-      {/* Founder About Section */}
-      <section className="text-center px-[7%] md:px-[15%] py-[60px] md:py-[90px] bg-white">
-
-        <p className="text-[#d85b86] tracking-[4px] text-[13px] font-bold mb-5">
-          OUR STORY
-        </p>
-
-        <h2 className="text-[29px] md:text-[38px] mb-[25px] font-bold">
-          A Vision Beyond <span className="text-[#d85b86]">Photography</span>
-        </h2>
-
-        <p className="max-w-[750px] mx-auto text-[#666] leading-[2] text-base">
-          Ad Production was built with a simple vision —
-          to capture emotions, preserve memories and tell
-          beautiful stories through cinematic visuals.
-
-          With 6 years of experience in cinematography,
-          videography and filmmaking, we focus on creativity,
-          quality and meaningful storytelling.
-        </p>
-
-      </section>
 
       {/* Co-Founder Hero Section */}
       <section className="min-h-[90vh] flex flex-col md:flex-row items-center justify-between px-[7%] md:px-[10%] py-[50px] md:py-[80px] gap-[60px]">
@@ -137,7 +115,7 @@ function Founder() {
         <div className="flex-1 flex justify-center flex-col items-center">
 
           <img
-            src="/src/assets/Co-Founder.jpg"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQJrhMYBGGOlZyDYZUMCD9D925xJF2-zfwIpBKCl-1RKKnxZ_9Tnbmc5w&s=10"
             alt="Co-Founder of The Vivah Verse"
             className="w-full max-w-[430px] h-[420px] md:h-[550px] object-cover rounded-t-[220px] rounded-b-[10px] shadow-[0_15px_40px_rgba(0,0,0,0.12)]"
           />
@@ -145,7 +123,8 @@ function Founder() {
           <h3 className="text-[24px] font-bold mt-5 mb-[15px] text-[#d85b86] text-center">
             Co-Founder
             <br />
-            Rohit Makode
+            
+            <a className="text-blue-700" href="https://www.instagram.com/_rohitt_003__/"> Rohit Makode</a>
           </h3>
 
         </div>
@@ -164,7 +143,7 @@ function Founder() {
         </h2>
 
         <p className="max-w-[750px] mx-auto text-[#666] leading-[2] text-base">
-          Ad Production was built with a simple vision —
+          The Vivah Verse was built with a simple vision —
           to capture emotions, preserve memories and tell
           beautiful stories through cinematic visuals.
 

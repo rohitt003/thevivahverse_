@@ -320,7 +320,25 @@ function Home() {
 
         <p className="text-[#bbb] text-[11px] mt-3">
           © 2026 The Vivah Verse. All Rights Reserved.
+          <br />
+          For Enquiry call 
+          <br />
+           8305608952, 6269572793
         </p>
+
+         <p className="text-[#bbb] text-[11px] mt-3">
+          © 2026 The Vivah Verse Visit On Instagram
+          <br />
+          <a className="text-blue-500" href="https://www.instagram.com/thevivahverse_/">@thevivahverse_</a>
+          <br />
+          Visit Our Founder & Co-Founder's Instagram
+          <br />
+          <h1>
+           <a className="text-blue-500" href="https://www.instagram.com/ad_photography2014/"> Founder Abhishek Narwariya </a>
+          <br /> <a className="text-blue-500" href="https://www.instagram.com/_rohitt_003__/">Co-Founder Rohit Makode</a>
+        </h1>
+        </p>
+       
 
       </footer>
 

@@ -1,8 +1,8 @@
 
 import React from "react";
-import "./Inquiry.css";
 
 function Inquiry() {
+
   const handleSubmit = (e) => {
     e.preventDefault();
 
@@ -38,20 +38,40 @@ Message: ${message}
   };
 
   return (
-    <section className="inquiry-section" id="inquiry">
-      <div className="inquiry-content">
+    <section
+      className="scroll-mt-20 bg-[#f8f3ed] px-5 py-20"
+      id="inquiry"
+    >
 
-        <p>THE VIVAH VERSE</p>
-        <h1>Let's Create Your Story</h1>
-        <p>Tell us about your beautiful wedding celebration.</p>
+      <div className="mx-auto max-w-[650px] text-center">
 
-        <form onSubmit={handleSubmit}>
+        {/* Heading */}
+
+        <p className="mb-3 text-sm tracking-[4px] text-[#9c7156]">
+          THE VIVAH VERSE
+        </p>
+
+        <h1 className="text-[32px] font-normal text-[#72513e] sm:text-[42px]">
+          Let's Create Your Story
+        </h1>
+
+        <p className="mt-4 text-[#777]">
+          Tell us about your beautiful wedding celebration.
+        </p>
+
+        {/* Inquiry Form */}
+
+        <form
+          onSubmit={handleSubmit}
+          className="mt-[35px] flex flex-col gap-[18px]"
+        >
 
           <input
             name="name"
             type="text"
             placeholder="Your Name"
             required
+            className="border border-[#ded1c5] bg-[#e5ded7] p-[15px] text-[15px] outline-none transition focus:border-[#9c7156]"
           />
 
           <input
@@ -59,6 +79,7 @@ Message: ${message}
             type="email"
             placeholder="Your Email"
             required
+            className="border border-[#ded1c5] bg-[#e5ded7] p-[15px] text-[15px] outline-none transition focus:border-[#9c7156]"
           />
 
           <input
@@ -66,30 +87,51 @@ Message: ${message}
             type="tel"
             placeholder="Phone Number"
             required
+            className="border border-[#ded1c5] bg-[#e5ded7] p-[15px] text-[15px] outline-none transition focus:border-[#9c7156]"
           />
 
-          <select name="event" required defaultValue="">
-            <option value="" disabled>Select Event</option>
+          <select
+            name="event"
+            required
+            defaultValue=""
+            className="border border-[#ded1c5] bg-[#e5ded7] p-[15px] text-[15px] outline-none focus:border-[#9c7156]"
+          >
+            <option value="" disabled>
+              Select Event
+            </option>
+
             <option value="Wedding">Wedding</option>
             <option value="Pre-Wedding">Pre-Wedding</option>
             <option value="Engagement">Engagement</option>
             <option value="Reception">Reception</option>
           </select>
 
-          <input name="date" type="date" />
+          <input
+            name="date"
+            type="date"
+            className="border border-[#ded1c5] bg-[#e5ded7] p-[15px] text-[15px] outline-none focus:border-[#9c7156]"
+          />
 
           <textarea
             name="message"
             placeholder="Your Message"
             rows="5"
+            className="resize-none border border-[#ded1c5] bg-[#e5ded7] p-[15px] text-[15px] outline-none focus:border-[#9c7156]"
           />
 
-          <button type="submit">
+          {/* Submit Button */}
+
+          <button
+            type="submit"
+            className="cursor-pointer bg-[#9c7156] p-[17px] text-white transition duration-300 hover:bg-[#72513e]"
+          >
             SEND INQUIRY ↗
           </button>
 
         </form>
+
       </div>
+
     </section>
   );
 }
